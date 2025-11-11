@@ -1,11 +1,10 @@
 const mongoose = require('mongoose');
 
 const carSchema = mongoose.Schema({
-  name: String,
-  make: String,
-  model: String,
+  make: { type: String, required: true },
+  model: { type: String, required: true },
+  year: { type: String, required: true },
   trim: String,
-  Year: Number,
   color: String,
 });
 
